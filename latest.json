@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "url": "https://gh-proxy.com/https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.0/BP-Assistant-Setup-1.4.0.exe",
-  "browserUrl": "https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.0/BP-Assistant-Setup-1.4.0.exe",
-  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/914486524",
-  "size": 35171840,
-  "sha256": "ec0086649dbe2efd0d09138285421d2b26e0c4684dab5f54910b8342886393f7",
-  "notes": "v1.4.0：对位优先（预计对线胜率+常见对位问题），再看小规模/大规模团战及队友英雄相性，再看盲选稳健与你的★绝活。新增顶部「打法」偏好。",
+  "version": "1.4.1",
+  "url": "https://gh-proxy.com/https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.1/BP-Assistant-Setup-1.4.1.exe",
+  "browserUrl": "https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.1/BP-Assistant-Setup-1.4.1.exe",
+  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/914526561",
+  "size": 35175424,
+  "sha256": "287c5b24409e439bdb1e7bece6d519a2f9e37f60ef5d4c6bc83f1d07c844a153",
+  "notes": "v1.4.1：新增“池外最强”独立推荐行；对方先亮时每个推荐附一句“对线注意”；推荐理由精简并优先显示重要项；“无敌画面”改为“理想场景”。",
   "publishedAt": "2026-12-21"
 }
