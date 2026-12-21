@@ -1,10 +1,10 @@
 {
-  "version": "1.4.1",
-  "url": "https://gh-proxy.com/https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.1/BP-Assistant-Setup-1.4.1.exe",
-  "browserUrl": "https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.1/BP-Assistant-Setup-1.4.1.exe",
-  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/914526561",
-  "size": 35175424,
-  "sha256": "287c5b24409e439bdb1e7bece6d519a2f9e37f60ef5d4c6bc83f1d07c844a153",
-  "notes": "v1.4.1：新增“池外最强”独立推荐行；对方先亮时每个推荐附一句“对线注意”；推荐理由精简并优先显示重要项；“无敌画面”改为“理想场景”。",
+  "version": "1.5.0",
+  "url": "https://gh-proxy.com/https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.5.0/BP-Assistant-Setup-1.5.0.exe",
+  "browserUrl": "https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.5.0/BP-Assistant-Setup-1.5.0.exe",
+  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/914571962",
+  "size": 35186176,
+  "sha256": "1ea4a3711c87deb15325fed3d8d0e9552450f13594d0a258435f3cf41b06563e",
+  "notes": "v1.5.0：下路改为 2v2 双人路组合（璐璐+芸阿娜对艾希+阿利斯塔推荐芸阿娜而不是烬），打野改为野区强度/入侵/团队需求模型；不再套单人线对位。",
   "publishedAt": "2026-12-21"
 }
