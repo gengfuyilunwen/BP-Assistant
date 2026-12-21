@@ -2,9 +2,9 @@
   "version": "1.4.0",
   "url": "https://gh-proxy.com/https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.0/BP-Assistant-Setup-1.4.0.exe",
   "browserUrl": "https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.4.0/BP-Assistant-Setup-1.4.0.exe",
-  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/914480749",
+  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/914486524",
   "size": 35171840,
-  "sha256": "bb44dbdb6390d51c2bda379acb48c1e6d0f7dacfdd5006629acbafcacf2650d0",
+  "sha256": "ec0086649dbe2efd0d09138285421d2b26e0c4684dab5f54910b8342886393f7",
   "notes": "v1.4.0：对位优先（预计对线胜率+常见对位问题），再看小规模/大规模团战及队友英雄相性，再看盲选稳健与你的★绝活。新增顶部「打法」偏好。",
   "publishedAt": "2026-12-21"
 }
