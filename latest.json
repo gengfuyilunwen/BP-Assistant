@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
-  "url": "https://gh-proxy.com/https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.5.0/BP-Assistant-Setup-1.5.0.exe",
-  "browserUrl": "https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.5.0/BP-Assistant-Setup-1.5.0.exe",
-  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/914571962",
-  "size": 35186176,
-  "sha256": "1ea4a3711c87deb15325fed3d8d0e9552450f13594d0a258435f3cf41b06563e",
-  "notes": "v1.5.0：下路改为 2v2 双人路组合（璐璐+芸阿娜对艾希+阿利斯塔推荐芸阿娜而不是烬），打野改为野区强度/入侵/团队需求模型；不再套单人线对位。",
-  "publishedAt": "2026-12-21"
+  "version": "1.6.0",
+  "url": "https://gh-proxy.com/https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.6.0/BP-Assistant-Setup-1.6.0.exe",
+  "browserUrl": "https://github.com/gengfuyilunwen/BP-Assistant/releases/download/v1.6.0/BP-Assistant-Setup-1.6.0.exe",
+  "apiUrl": "https://api.github.com/repos/gengfuyilunwen/BP-Assistant/releases/assets/919310638",
+  "size": 35193856,
+  "sha256": "35655c2d6b920c2b610582eff57acd17098f668f22cd9cd6a22fc4463a77087a",
+  "notes": "v1.6.0：团队伤害构成（上单+ADC双AP时中单补AD）、最后手补位、辅助视角2v2、队伍突脸与卡莎/璐璐错配；新增排序（对线/打团最强）与对位心态（抗压/不抗压）。",
+  "publishedAt": "2026-12-22"
 }
